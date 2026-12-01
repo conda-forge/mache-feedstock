@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mache
-  version: "5.5.2"
+  version: "5.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/E3SM-Project/mache/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 885fbb6b58710fba330a509a48eb54fb08e23affda90182331af5c6d39e8e1e5
+  sha256: d24340864d85affe3fc821f6687771cd3d5c250e611633cc5c89ef726453e994
 
 build:
   number: 0
